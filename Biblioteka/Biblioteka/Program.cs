@@ -13,7 +13,7 @@ internal class Program
         await ZasilDane(db);
 
         // TEST 1: Symulacja awarii i rollback
-        Console.WriteLine($"\n=== TEST: Symulacja awarii z rollback ===");
+        Console.WriteLine($"\n=== TEST: Symulacja awarii z rollback === ");
         using var crashDb = new LibraryContext();
         var crashService = new BorrowService(crashDb);
 
